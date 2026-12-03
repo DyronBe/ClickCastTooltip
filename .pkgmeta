@@ -1,0 +1,7 @@
+package-as: ClickCastTooltip
+
+ignore:
+  - deploy.sh
+  - README.md
+  - .github
+  - docs

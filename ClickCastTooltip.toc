@@ -1,0 +1,11 @@
+## Interface: 16001, 120100, 120105, 120107
+## Title: Click Cast Tooltip
+## Notes: Shows, when hovering a unit frame, which click casts which spell (cost, range, cooldown).
+## Notes-frFR: Affiche, au survol d'un portrait, quel clic lance quel sort (coût, portée et recharge).
+## Author: DyronBe
+## Version: @project-version@
+## Category: Combat
+## SavedVariables: ClickCastTooltipDB
+
+Locales.lua
+ClickCastTooltip.lua
