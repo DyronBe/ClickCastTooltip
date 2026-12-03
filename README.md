@@ -1,5 +1,7 @@
 # Click Cast Tooltip
 
+<p align="center"><img src="docs/logo.png" alt="logo" width="160"></p>
+
 See at a glance which mouse click casts which spell when you hover a unit frame (party, raid, target, focus…).
 
 Click Cast Tooltip reads Blizzard's built-in **Click Casting** bindings and shows them, live, next to the frame you are about to click.

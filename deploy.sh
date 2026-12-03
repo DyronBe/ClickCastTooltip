@@ -9,6 +9,6 @@ mapfile -t files < <(grep -v '^\s*\(#\|$\)' "$name.toc" | tr -d '\r')
 for flavor in _forever_ _retail_; do
     dest="$WOW/$flavor/Interface/AddOns/$name"
     mkdir -p "$dest"
-    cp "$name.toc" "${files[@]}" "$dest/"
+    cp "$name.toc" Logo.tga "${files[@]}" "$dest/"
     echo "déployé : $dest"
 done

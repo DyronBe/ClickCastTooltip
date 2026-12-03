@@ -4,7 +4,9 @@
 ## Notes-frFR: Affiche, au survol d'un portrait, quel clic lance quel sort (coût, portée et recharge).
 ## Author: DyronBe
 ## Version: @project-version@
+## IconTexture: Interface\AddOns\ClickCastTooltip\Logo
 ## Category: Combat
+## X-Curse-Project-ID: 1848610
 ## SavedVariables: ClickCastTooltipDB
 
 Locales.lua
